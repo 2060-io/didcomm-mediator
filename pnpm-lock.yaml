@@ -7,10 +7,10 @@ settings:
 overrides:
   tsyringe: 4.8.0
   typescript: ~5.9.3
-  '@credo-ts/askar': 0.8.0-alpha-20261201195726
-  '@credo-ts/core': 0.8.0-alpha-20261201195726
-  '@credo-ts/didcomm': 0.8.0-alpha-20261201195726
-  '@credo-ts/node': 0.8.0-alpha-20261201195726
+  '@credo-ts/askar': 0.8.0-alpha-20261202140646
+  '@credo-ts/core': 0.8.0-alpha-20261202140646
+  '@credo-ts/didcomm': 0.8.0-alpha-20261202140646
+  '@credo-ts/node': 0.8.0-alpha-20261202140646
   '@openwallet-foundation/askar-nodejs': 0.8.0-alpha-20261124202117
   '@openwallet-foundation/askar-shared': 0.8.0-alpha-20261124202117
   ws: ^8.13.0
@@ -22,29 +22,29 @@ importers:
   .:
     dependencies:
       '@credo-ts/askar':
-        specifier: 0.8.0-alpha-20261201195726
-        version: 0.8.0-alpha-20261201195726(@openwallet-foundation/askar-shared@0.8.0-alpha-20261124202117)(typescript@5.9.3)
+        specifier: 0.8.0-alpha-20261202140646
+        version: 0.8.0-alpha-20261202140646(@openwallet-foundation/askar-shared@0.8.0-alpha-20261124202117)(typescript@5.9.3)
       '@credo-ts/core':
-        specifier: 0.8.0-alpha-20261201195726
-        version: 0.8.0-alpha-20261201195726(typescript@5.9.3)
+        specifier: 0.8.0-alpha-20261202140646
+        version: 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@credo-ts/didcomm':
-        specifier: 0.8.0-alpha-20261201195726
-        version: 0.8.0-alpha-20261201195726(typescript@5.9.3)
+        specifier: 0.8.0-alpha-20261202140646
+        version: 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@credo-ts/didcomm-push-notifications':
         specifier: ^0.0.1
-        version: 0.0.1(@credo-ts/core@0.8.0-alpha-20261201195726(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261201195726(typescript@5.9.3))
+        version: 0.0.1(@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3))
       '@credo-ts/didcomm-shorten-url':
         specifier: 0.2.0
-        version: 0.2.0(@credo-ts/core@0.8.0-alpha-20261201195726(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261201195726(typescript@5.9.3))
+        version: 0.2.0(@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3))
       '@credo-ts/didcomm-transport-queue-postgres':
         specifier: 0.0.3
-        version: 0.0.3(@credo-ts/core@0.8.0-alpha-20261201195726(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261201195726(typescript@5.9.3))
+        version: 0.0.3(@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3))
       '@credo-ts/node':
-        specifier: 0.8.0-alpha-20261201195726
-        version: 0.8.0-alpha-20261201195726(typescript@5.9.3)
+        specifier: 0.8.0-alpha-20261202140646
+        version: 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@credo-ts/webvh':
-        specifier: 0.8.0-alpha-20261201195726
-        version: 0.8.0-alpha-20261201195726(typescript@5.9.3)
+        specifier: 0.8.0-alpha-20261202140646
+        version: 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@openwallet-foundation/askar-nodejs':
         specifier: 0.8.0-alpha-20261124202117
         version: 0.8.0-alpha-20261124202117
@@ -380,43 +380,43 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@credo-ts/askar@0.8.0-alpha-20261201195726':
-    resolution: {integrity: sha512-GtllKATZ1bK0XO4fbzNt+I9oiVVI4mkwJbvJZIqEeCjYM/cd7kHAaWX4EejMhiCTme6Van/F45oE4VTw4v1gfg==}
+  '@credo-ts/askar@0.8.0-alpha-20261202140646':
+    resolution: {integrity: sha512-jUfqkdhrzV5lN+IOMhTsHgJXI2KxjjEc5E3ZLE9sDftaRYPJkpy7PWMftGsln3zR8R7rQ/KDoWlIQQED74QW4A==}
     peerDependencies:
       '@openwallet-foundation/askar-shared': 0.8.0-alpha-20261124202117
 
-  '@credo-ts/core@0.8.0-alpha-20261201195726':
-    resolution: {integrity: sha512-AHPqbdvsXwFmmepeSZORcIWc6VBjmeeyTEequN3bnwCktRwivuHaTO+Oq9aqpENOKHD6PbaQHOERAThR14qkqw==}
+  '@credo-ts/core@0.8.0-alpha-20261202140646':
+    resolution: {integrity: sha512-KrJuPd2ZosBHOFOAYXQqrOc2H9XQoNGDBQ70DxX1WGbixnBhiSLYEuwoVbmN85tgxkc3jJpCm2AcJ1Uec/UgiQ==}
 
   '@credo-ts/didcomm-push-notifications@0.0.1':
     resolution: {integrity: sha512-gWeIsjDMxMrcdJF9ZZ1hhL2IO1gWWJ0iflrg+NzTEn6D1VkgzdQgrJcv5zSXxjQ2Xj+wEp4XrmuQYUVbp8hALA==}
     peerDependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261201195726
-      '@credo-ts/didcomm': 0.8.0-alpha-20261201195726
+      '@credo-ts/core': 0.8.0-alpha-20261202140646
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646
 
   '@credo-ts/didcomm-shorten-url@0.2.0':
     resolution: {integrity: sha512-cQaXI5MgBsXAnzPxz4m30eB5yyH3Hpf1jTap/OFUApXhYnRxdO4GDTni2r1pDr8azrqOHNKOVjxCP0rjGhKYOg==}
     peerDependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261201195726
-      '@credo-ts/didcomm': 0.8.0-alpha-20261201195726
+      '@credo-ts/core': 0.8.0-alpha-20261202140646
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646
 
   '@credo-ts/didcomm-transport-queue-postgres@0.0.3':
     resolution: {integrity: sha512-Ah1zzBA9MaVFJCCj+z7OWMVTIJA5iTaH1oTZSCxOkpW59G4l0lkgWAo7zr9VuDlMgt6Ar0oX0x5G8gDCnPDEWA==}
     peerDependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261201195726
-      '@credo-ts/didcomm': 0.8.0-alpha-20261201195726
+      '@credo-ts/core': 0.8.0-alpha-20261202140646
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646
 
-  '@credo-ts/didcomm@0.8.0-alpha-20261201195726':
-    resolution: {integrity: sha512-zpHXmrbKEyA5J/Eo67LFyGeJkmltmLA9olxY8s2z4VQf6D52fAY2w8sFU0caRbqe1YQLBg0zGnOZiL6lYfbsog==}
+  '@credo-ts/didcomm@0.8.0-alpha-20261202140646':
+    resolution: {integrity: sha512-zlhG8mQXXxaL3pGMSERKppCIYQC2gliAGMZtWijocnwabDYIwSyLQyzlNWz+xHHofDwKPUgj2lTAow2SaRju3g==}
 
-  '@credo-ts/node@0.8.0-alpha-20261201195726':
-    resolution: {integrity: sha512-4WPGO6Ax37xPgRWvs8yAKsQl7aEVVNnUXhJ1IO5THZutF6rGLiHXYuLwUxu3o4G6ROUIU+0MdDjoIFlmzVWQJQ==}
+  '@credo-ts/node@0.8.0-alpha-20261202140646':
+    resolution: {integrity: sha512-yfFsPm1RK06loU+IknATZbiKetEJhG7dyQtu8zZXQ7Cp5b1AogmsoEHXjJtjD6eAgVU4+xhMgluNOpoJuRHxtA==}
     engines: {node: '>=22'}
 
-  '@credo-ts/webvh@0.8.0-alpha-20261201195726':
-    resolution: {integrity: sha512-TBMjRgaTmSUrP3IguS7JFejTHESlDmB9vplvbO6T2mF9pFXI3+2PQ39sAEo5KAHaY79gnAWkxnGnOJnELtpV+w==}
+  '@credo-ts/webvh@0.8.0-alpha-20261202140646':
+    resolution: {integrity: sha512-KKMpImhvE9MqBhO9+PW3FQyKbELi3NnqBoj09AVPeO3pyJ+s8qS2VwCPBnb0yEv86/wuTEbeM+IxcOrAWPOT6Q==}
     peerDependencies:
-      '@credo-ts/anoncreds': 0.8.0-alpha-20261201195726
+      '@credo-ts/anoncreds': 0.8.0-alpha-20261202140646
     peerDependenciesMeta:
       '@credo-ts/anoncreds':
         optional: true
@@ -3906,9 +3906,9 @@ snapshots:
   '@cbor-extract/cbor-extract-win32-x64@2.2.3':
     optional: true
 
-  '@credo-ts/askar@0.8.0-alpha-20261201195726(@openwallet-foundation/askar-shared@0.8.0-alpha-20261124202117)(typescript@5.9.3)':
+  '@credo-ts/askar@0.8.0-alpha-20261202140646(@openwallet-foundation/askar-shared@0.8.0-alpha-20261124202117)(typescript@5.9.3)':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261201195726(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@noble/curves': 2.4.0
       '@openwallet-foundation/askar-shared': 0.8.0-alpha-20261124202117
       '@panva/hpke-noble': 1.1.9(hpke@1.1.10)
@@ -3921,7 +3921,7 @@ snapshots:
       - supports-color
       - typescript
 
-  '@credo-ts/core@0.8.0-alpha-20261201195726(typescript@5.9.3)':
+  '@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3)':
     dependencies:
       '@animo-id/pex': 6.1.1
       '@astronautlabs/jsonpath': 1.1.2
@@ -3966,34 +3966,34 @@ snapshots:
       - supports-color
       - typescript
 
-  '@credo-ts/didcomm-push-notifications@0.0.1(@credo-ts/core@0.8.0-alpha-20261201195726(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261201195726(typescript@5.9.3))':
+  '@credo-ts/didcomm-push-notifications@0.0.1(@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3))':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261201195726(typescript@5.9.3)
-      '@credo-ts/didcomm': 0.8.0-alpha-20261201195726(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       class-transformer: 0.5.1
       class-validator: 0.14.4
 
-  '@credo-ts/didcomm-shorten-url@0.2.0(@credo-ts/core@0.8.0-alpha-20261201195726(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261201195726(typescript@5.9.3))':
+  '@credo-ts/didcomm-shorten-url@0.2.0(@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3))':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261201195726(typescript@5.9.3)
-      '@credo-ts/didcomm': 0.8.0-alpha-20261201195726(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       class-transformer: 0.5.1
       class-validator: 0.14.4
       reflect-metadata: 0.1.14
       tsyringe: 4.8.0
 
-  '@credo-ts/didcomm-transport-queue-postgres@0.0.3(@credo-ts/core@0.8.0-alpha-20261201195726(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261201195726(typescript@5.9.3))':
+  '@credo-ts/didcomm-transport-queue-postgres@0.0.3(@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3))':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261201195726(typescript@5.9.3)
-      '@credo-ts/didcomm': 0.8.0-alpha-20261201195726(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       pg: 8.20.0
       pg-pubsub: 0.8.1
     transitivePeerDependencies:
       - pg-native
 
-  '@credo-ts/didcomm@0.8.0-alpha-20261201195726(typescript@5.9.3)':
+  '@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3)':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261201195726(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@stablelib/ed25519': 2.1.1
       class-transformer: 0.5.1
       class-validator: 0.14.4
@@ -4005,10 +4005,10 @@ snapshots:
       - supports-color
       - typescript
 
-  '@credo-ts/node@0.8.0-alpha-20261201195726(typescript@5.9.3)':
+  '@credo-ts/node@0.8.0-alpha-20261202140646(typescript@5.9.3)':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261201195726(typescript@5.9.3)
-      '@credo-ts/didcomm': 0.8.0-alpha-20261201195726(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@types/express': 5.0.6
       '@types/node': 20.19.39
       '@types/ws': 8.18.1
@@ -4022,9 +4022,9 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@credo-ts/webvh@0.8.0-alpha-20261201195726(typescript@5.9.3)':
+  '@credo-ts/webvh@0.8.0-alpha-20261202140646(typescript@5.9.3)':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261201195726(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       class-transformer: 0.5.1
       class-validator: 0.14.4
       didwebvh-ts: 2.8.0
