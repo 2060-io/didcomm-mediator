@@ -16,7 +16,6 @@ import { agentDependencies, DidCommWsInboundTransport } from '@credo-ts/node'
 import { askarNodeJS } from '@openwallet-foundation/askar-nodejs'
 import cors from 'cors'
 import express from 'express'
-import { createRequire } from 'module'
 import { Socket } from 'net'
 import path from 'path'
 import fs from 'fs'
@@ -42,10 +41,6 @@ const CLIENT_AGENT_DB_PATH =
 const CLIENT_MEDIATOR_DID_URL = Boolean(process.env.CLIENT_MEDIATOR_DID_URL) || false
 const CLIENT_AGENT_BASE_URL = process.env.CLIENT_AGENT_URL || 'http://localhost:4000/invitation'
 
-const cjsRequire = createRequire(import.meta.url)
-const { registerAskar } = cjsRequire('@openwallet-foundation/askar-shared')
-
-registerAskar?.({ askar: askarNodeJS })
 const askar = askarNodeJS
 
 const logger = new ConsoleLogger(LogLevel.Debug)
