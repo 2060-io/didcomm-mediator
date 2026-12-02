@@ -7,12 +7,12 @@ settings:
 overrides:
   tsyringe: 4.8.0
   typescript: ~5.9.3
-  '@credo-ts/askar': 0.8.0-alpha-20261120171901
-  '@credo-ts/core': 0.8.0-alpha-20261120171901
-  '@credo-ts/didcomm': 0.8.0-alpha-20261120171901
-  '@credo-ts/node': 0.8.0-alpha-20261120171901
-  '@openwallet-foundation/askar-nodejs': 0.6.1
-  '@openwallet-foundation/askar-shared': 0.6.1
+  '@credo-ts/askar': 0.8.0-alpha-20261202140646
+  '@credo-ts/core': 0.8.0-alpha-20261202140646
+  '@credo-ts/didcomm': 0.8.0-alpha-20261202140646
+  '@credo-ts/node': 0.8.0-alpha-20261202140646
+  '@openwallet-foundation/askar-nodejs': 0.8.0-alpha-20261124202117
+  '@openwallet-foundation/askar-shared': 0.8.0-alpha-20261124202117
   ws: ^8.13.0
   '@types/ws': ^8.5.13
   '@types/node': ^20.14.9
@@ -22,35 +22,35 @@ importers:
   .:
     dependencies:
       '@credo-ts/askar':
-        specifier: 0.8.0-alpha-20261120171901
-        version: 0.8.0-alpha-20261120171901(@openwallet-foundation/askar-shared@0.6.1)(typescript@5.9.3)
+        specifier: 0.8.0-alpha-20261202140646
+        version: 0.8.0-alpha-20261202140646(@openwallet-foundation/askar-shared@0.8.0-alpha-20261124202117)(typescript@5.9.3)
       '@credo-ts/core':
-        specifier: 0.8.0-alpha-20261120171901
-        version: 0.8.0-alpha-20261120171901(typescript@5.9.3)
+        specifier: 0.8.0-alpha-20261202140646
+        version: 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@credo-ts/didcomm':
-        specifier: 0.8.0-alpha-20261120171901
-        version: 0.8.0-alpha-20261120171901(typescript@5.9.3)
+        specifier: 0.8.0-alpha-20261202140646
+        version: 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@credo-ts/didcomm-push-notifications':
         specifier: ^0.0.1
-        version: 0.0.1(@credo-ts/core@0.8.0-alpha-20261120171901(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261120171901(typescript@5.9.3))
+        version: 0.0.1(@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3))
       '@credo-ts/didcomm-shorten-url':
         specifier: 0.2.0
-        version: 0.2.0(@credo-ts/core@0.8.0-alpha-20261120171901(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261120171901(typescript@5.9.3))
+        version: 0.2.0(@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3))
       '@credo-ts/didcomm-transport-queue-postgres':
         specifier: 0.0.3
-        version: 0.0.3(@credo-ts/core@0.8.0-alpha-20261120171901(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261120171901(typescript@5.9.3))
+        version: 0.0.3(@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3))
       '@credo-ts/node':
-        specifier: 0.8.0-alpha-20261120171901
-        version: 0.8.0-alpha-20261120171901(typescript@5.9.3)
+        specifier: 0.8.0-alpha-20261202140646
+        version: 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@credo-ts/webvh':
-        specifier: 0.8.0-alpha-20261120171901
-        version: 0.8.0-alpha-20261120171901(typescript@5.9.3)
+        specifier: 0.8.0-alpha-20261202140646
+        version: 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@openwallet-foundation/askar-nodejs':
-        specifier: 0.6.1
-        version: 0.6.1
+        specifier: 0.8.0-alpha-20261124202117
+        version: 0.8.0-alpha-20261124202117
       '@openwallet-foundation/askar-shared':
-        specifier: 0.6.1
-        version: 0.6.1
+        specifier: 0.8.0-alpha-20261124202117
+        version: 0.8.0-alpha-20261124202117
       '@types/amqplib':
         specifier: ^0.10.4
         version: 0.10.8
@@ -380,43 +380,43 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@credo-ts/askar@0.8.0-alpha-20261120171901':
-    resolution: {integrity: sha512-DJTrDE7a/qZAgD2SyXYflIjrSLeV8q2x5cOnGjRgY3zqdb/J5tTZpzW94kRxwo5lhC9U5g5d2liWxS982O3lVA==}
+  '@credo-ts/askar@0.8.0-alpha-20261202140646':
+    resolution: {integrity: sha512-jUfqkdhrzV5lN+IOMhTsHgJXI2KxjjEc5E3ZLE9sDftaRYPJkpy7PWMftGsln3zR8R7rQ/KDoWlIQQED74QW4A==}
     peerDependencies:
-      '@openwallet-foundation/askar-shared': 0.6.1
+      '@openwallet-foundation/askar-shared': 0.8.0-alpha-20261124202117
 
-  '@credo-ts/core@0.8.0-alpha-20261120171901':
-    resolution: {integrity: sha512-/MVGc8qrTktIgQZReMMs0hY4qnX1PzLTWoc6pmPEdcCBs6TltFHC0FkFOsBCTg8ucBOATeLY49ovJ+D1Aj70ZA==}
+  '@credo-ts/core@0.8.0-alpha-20261202140646':
+    resolution: {integrity: sha512-KrJuPd2ZosBHOFOAYXQqrOc2H9XQoNGDBQ70DxX1WGbixnBhiSLYEuwoVbmN85tgxkc3jJpCm2AcJ1Uec/UgiQ==}
 
   '@credo-ts/didcomm-push-notifications@0.0.1':
     resolution: {integrity: sha512-gWeIsjDMxMrcdJF9ZZ1hhL2IO1gWWJ0iflrg+NzTEn6D1VkgzdQgrJcv5zSXxjQ2Xj+wEp4XrmuQYUVbp8hALA==}
     peerDependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261120171901
-      '@credo-ts/didcomm': 0.8.0-alpha-20261120171901
+      '@credo-ts/core': 0.8.0-alpha-20261202140646
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646
 
   '@credo-ts/didcomm-shorten-url@0.2.0':
     resolution: {integrity: sha512-cQaXI5MgBsXAnzPxz4m30eB5yyH3Hpf1jTap/OFUApXhYnRxdO4GDTni2r1pDr8azrqOHNKOVjxCP0rjGhKYOg==}
     peerDependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261120171901
-      '@credo-ts/didcomm': 0.8.0-alpha-20261120171901
+      '@credo-ts/core': 0.8.0-alpha-20261202140646
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646
 
   '@credo-ts/didcomm-transport-queue-postgres@0.0.3':
     resolution: {integrity: sha512-Ah1zzBA9MaVFJCCj+z7OWMVTIJA5iTaH1oTZSCxOkpW59G4l0lkgWAo7zr9VuDlMgt6Ar0oX0x5G8gDCnPDEWA==}
     peerDependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261120171901
-      '@credo-ts/didcomm': 0.8.0-alpha-20261120171901
+      '@credo-ts/core': 0.8.0-alpha-20261202140646
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646
 
-  '@credo-ts/didcomm@0.8.0-alpha-20261120171901':
-    resolution: {integrity: sha512-tENj3qW5M4pKAVCYXnPs1JbxBJL3K23IcI1mfWJ5CgYD8JDxAaXws3QJuv+dQpqA4xN0z9vtdfJ1UtAnEif4IQ==}
+  '@credo-ts/didcomm@0.8.0-alpha-20261202140646':
+    resolution: {integrity: sha512-zlhG8mQXXxaL3pGMSERKppCIYQC2gliAGMZtWijocnwabDYIwSyLQyzlNWz+xHHofDwKPUgj2lTAow2SaRju3g==}
 
-  '@credo-ts/node@0.8.0-alpha-20261120171901':
-    resolution: {integrity: sha512-QMy5UsLift9XOWInALOLFd+kyMz5LKRmUOR94E0cSL+dzvqmZfzlZ5DGzGWAPfkCf/rsAvxL4ntwiQNMZR3mtw==}
+  '@credo-ts/node@0.8.0-alpha-20261202140646':
+    resolution: {integrity: sha512-yfFsPm1RK06loU+IknATZbiKetEJhG7dyQtu8zZXQ7Cp5b1AogmsoEHXjJtjD6eAgVU4+xhMgluNOpoJuRHxtA==}
     engines: {node: '>=22'}
 
-  '@credo-ts/webvh@0.8.0-alpha-20261120171901':
-    resolution: {integrity: sha512-KsSjfvQgY4A3IFa8ZY8zRjlYg7E9Ly5b8mz1G5pDRv/U167CxWLHGKm/6a+FCuTt82gfLB1+x7MygxQ47yX2IA==}
+  '@credo-ts/webvh@0.8.0-alpha-20261202140646':
+    resolution: {integrity: sha512-KKMpImhvE9MqBhO9+PW3FQyKbELi3NnqBoj09AVPeO3pyJ+s8qS2VwCPBnb0yEv86/wuTEbeM+IxcOrAWPOT6Q==}
     peerDependencies:
-      '@credo-ts/anoncreds': 0.8.0-alpha-20261120171901
+      '@credo-ts/anoncreds': 0.8.0-alpha-20261202140646
     peerDependenciesMeta:
       '@credo-ts/anoncreds':
         optional: true
@@ -636,6 +636,106 @@ packages:
     resolution: {integrity: sha512-TuB0x50EoAvEX/UEWITd8Mkn3WhiTjSvbTMCLj0BhsQEl5iUzjXdA0bETEVpTk+5TGTLR6QktI9H4hLviVeaAQ==}
     engines: {node: '>=v12.0.0'}
 
+  '@koromix/koffi-android-arm64@3.4.0':
+    resolution: {integrity: sha512-e+zGE7f61csB9F9y/fnvpgHbcaiRs9t6aOP1SOjQiCwo2sXX77Rx7FXacMUSOYvVsz7hTRB3bp2ynGi7dI8oOA==}
+    cpu: [arm64]
+    os: [android]
+
+  '@koromix/koffi-android-x64@3.4.0':
+    resolution: {integrity: sha512-tY5OdQF6fEL9B/uNs9ZcQmV2PmHXvuQ8HWL3LJalO0ki+QLg5/KafcK21+Q7V7J1kUegUWf+YO+s98S38/Pv0Q==}
+    cpu: [x64]
+    os: [android]
+
+  '@koromix/koffi-darwin-arm64@3.4.0':
+    resolution: {integrity: sha512-moMbYr1KioNaA1vkX7zCiwEvg58UY/04SYyJoVHebyAta7mRQCrZ2rorn50eXvC1urU8qFQmlXkx2WM6KlXCIQ==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@koromix/koffi-darwin-x64@3.4.0':
+    resolution: {integrity: sha512-aXrRkYf/+dPJqy64xZC5OpDUox8ewJy904Ao4/fGv3n/1FvlxunnmhZm3m681ikL9x09uU0pfIFyOWQ5j7ZeoA==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@koromix/koffi-freebsd-arm64@3.4.0':
+    resolution: {integrity: sha512-S3MTBoU9iTAK05DBDV91scr/ftsz7nJ4cxr158oPah+vDo4a2GQbxJvC3prvDBpBVl0LmZsuTHimkTYC28LXcA==}
+    cpu: [arm64]
+    os: [freebsd]
+
+  '@koromix/koffi-freebsd-ia32@3.4.0':
+    resolution: {integrity: sha512-IjEfJ8gOczHRXOc355Tp+oC/km21qS4l6xj0J82eH0FvlZj+L8deu+idgrIYwVAuKDGCH3pinfTqqgakKsqhlg==}
+    cpu: [ia32]
+    os: [freebsd]
+
+  '@koromix/koffi-freebsd-x64@3.4.0':
+    resolution: {integrity: sha512-sc6UwocxW+BtwDzW6u2/H80rEPnI2e8p847IyWBN7gUcysd/FFRdOOMwP6N40DgCUl7/rPZoJ98xLqKlH+YsNA==}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@koromix/koffi-linux-arm64@3.4.0':
+    resolution: {integrity: sha512-gFlLgAQ812o4FPu5w5wIpR47zWgO50AY18D1+yX7PZ8I+Q+VO8Pe9mj+K10i8EwXEuz1a+hhLErPVMLzLXJ9bA==}
+    cpu: [arm64]
+    os: [linux]
+
+  '@koromix/koffi-linux-arm@3.4.0':
+    resolution: {integrity: sha512-aXZG3z4tqFp6bqbAZDgZNQTiRZJxs6gEI18clBjfmByMPnYExfi6mrU0zKxX4ZqLiMaZ0/5ocwidz49c04MCMw==}
+    cpu: [arm]
+    os: [linux]
+
+  '@koromix/koffi-linux-ia32@3.4.0':
+    resolution: {integrity: sha512-1bFy3UsBfR2BrqG1rPdVftxdtRnu/ivZ1PYghzuRJNSzmpPMk0xjJ5lTXvuudPMqr3ShYL31I65d5DoyT1ar4Q==}
+    cpu: [ia32]
+    os: [linux]
+
+  '@koromix/koffi-linux-loong64@3.4.0':
+    resolution: {integrity: sha512-hUWHpaZcaWDDjBfzu2t3V7JoJRtRRGcy+UeLzV3KQPAob6QeaF0e0yF1I2Kq0FgKJWgZN1hn8oZSLHU4zSOX8Q==}
+    cpu: [loong64]
+    os: [linux]
+
+  '@koromix/koffi-linux-ppc64@3.4.0':
+    resolution: {integrity: sha512-/p3IY6bLqXI6VRpM3tj+KEp6r4jKF5x0x7raYQ3YrMvFry/D04GPVpUa3OZou7vUf5HtFpDCCqfWfGDwn1CIgg==}
+    cpu: [ppc64]
+    os: [linux]
+
+  '@koromix/koffi-linux-riscv64@3.4.0':
+    resolution: {integrity: sha512-Y3ZyAfr/vZOW7KTlrZsHRDaL6iC5ybo/TyLDOnAtXsdF8O0+TVxCaf+WabZTQe27Aepw/MUbhMcNA9OIdc8d0g==}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@koromix/koffi-linux-x64@3.4.0':
+    resolution: {integrity: sha512-GWxHMZC068+Mn1tBE33HyaeAnCVnxW8xi7OZ54vDHbDlTmaULh7Zu5nAA2OntFmvy4ovXu2+4JzcgGVgE2ngcA==}
+    cpu: [x64]
+    os: [linux]
+
+  '@koromix/koffi-openbsd-arm64@3.4.0':
+    resolution: {integrity: sha512-9bP8zy9yhhkovs2UQcZtmWQuw8024AqJ+BgoRQ3Xm32p0mYFncYVX8MOhT+RmUAM5kUgOaBaV1j4pvpOExLSxg==}
+    cpu: [arm64]
+    os: [openbsd]
+
+  '@koromix/koffi-openbsd-ia32@3.4.0':
+    resolution: {integrity: sha512-ahAFqd6WYJeYGosYuqIGJz2W6bf98oT1WIWGunf4iCf9Bx9E/qODL0gRhP0JYrGHdK5JB6egq21XDGZoncBQsA==}
+    cpu: [ia32]
+    os: [openbsd]
+
+  '@koromix/koffi-openbsd-x64@3.4.0':
+    resolution: {integrity: sha512-LBUfOcMsmV1dWgAYNHskBwR7k9+5qz6ctM8drtCW1CBk4zEayEqSWrRJSfQv4y8ULoZTQW4jRSuofzhMfGqo1A==}
+    cpu: [x64]
+    os: [openbsd]
+
+  '@koromix/koffi-win32-arm64@3.4.0':
+    resolution: {integrity: sha512-RweMwLeYUm3XC5ttvpeHdALxUAx13+9iooq0MkZROUVCwZI20FfQyyHB2he0MoT0Ehv+ssZ+B3QJBzvkqB2ZVw==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@koromix/koffi-win32-ia32@3.4.0':
+    resolution: {integrity: sha512-OoZySyl5PEmSNBqJN5/yf+ewGZUbhUbDix0gAhZ28SUOcTfY4NuBQY/HgUaUrDcO8p9Rck2acDcc/AnxiadGWg==}
+    cpu: [ia32]
+    os: [win32]
+
+  '@koromix/koffi-win32-x64@3.4.0':
+    resolution: {integrity: sha512-wYmu8Oj8wsCqflLbiqS/s/quoYaonIr/K50o9YQljRUT0qMFGO8gI1JczHwdGHbfZkksJg9GRIiKN6tsyQxNqA==}
+    cpu: [x64]
+    os: [win32]
+
   '@noble/ciphers@2.4.0':
     resolution: {integrity: sha512-AnjFn0Jv92laAkvMrghlFZq4qQCIN/4DxFV/eooqtC2YTjB7kBeLMS2T9KJX4Dn+ZVXLOwK0lSgqDtx9gvxtiw==}
     engines: {node: '>= 20.19.0'}
@@ -672,12 +772,12 @@ packages:
     resolution: {integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg==}
     engines: {node: '>= 8'}
 
-  '@openwallet-foundation/askar-nodejs@0.6.1':
-    resolution: {integrity: sha512-9cAXjAA9vHyUJ/wKZUCFpJZghcopR1DCEc98OdihY7X/RGSevuxA+twArLDgJSzasqINPNLMuGpp3FCJjVIlGg==}
-    engines: {node: '>= 18'}
+  '@openwallet-foundation/askar-nodejs@0.8.0-alpha-20261124202117':
+    resolution: {integrity: sha512-b8anPczs8ZWJ1+zr+pmmj1gsJsF0vQg2H+AgK03jObb32VR0d8E1KNbBs4vA0E/O2jMRdBBGfqcRjsaeCumsLg==}
+    engines: {node: '>= 22.12'}
 
-  '@openwallet-foundation/askar-shared@0.6.1':
-    resolution: {integrity: sha512-xjFYyK5Zk/uTFKfTn2BnnldmBLGWBkVfPhOoXQl122YcRVPN7BadAvFUi6Ad+zu7Nk3axj416+fvXtUUQm1Vig==}
+  '@openwallet-foundation/askar-shared@0.8.0-alpha-20261124202117':
+    resolution: {integrity: sha512-9Oa5Lc/FjHKmgZg9XA5yzouPiwxF8jqzPwTQvkJ1JzbHdNkO1GegFLBPDBWeUdZXxApR3YrqWFqGCORpyd73uw==}
 
   '@owf/cose@0.7.0':
     resolution: {integrity: sha512-A4KV1KUo+/k+WMpmIH8t2a/7cG/yWa9ErtK3HrYZWUcqCmHpIjSD/itzoKDySnHepsBA5W9Wxk+XHoQmLlJs6Q==}
@@ -694,8 +794,8 @@ packages:
   '@owf/x509@0.7.0':
     resolution: {integrity: sha512-d6ga6MQVme6/ZvcemoTLrlUb/HG4Dni1Tc2mNr25UUySW1ZtpAiRQ0JC0ps+W8q2yP8m0HrteiK0iZG09LTNvA==}
 
-  '@panva/hpke-noble@1.1.8':
-    resolution: {integrity: sha512-2btKppvJTOsfEjTaTMVJSqQvfld3CQXi7oPa7v0MzbIIJPCcr8PRwrAM1NBcJeqUxYUG6R9N5gjNAAbDOPylrA==}
+  '@panva/hpke-noble@1.1.9':
+    resolution: {integrity: sha512-vTMUasUY5oN6UAtkbfEYH8FTBrPsmkYNrpyFpuaqA/SQmFQPc8+uDFNQJzNKDw9nTdbAIHrIEiKmde7j6BlBQA==}
     peerDependencies:
       hpke: ^1.0.0
 
@@ -853,14 +953,17 @@ packages:
   '@sd-jwt/utils@0.15.0':
     resolution: {integrity: sha512-eHenn93LQD1DirBwz8bgE5vEH+sJaKKP+1y9kk2OGuPh1vLiw1hT0O7zlvRVHf9Z9SFYe09ZVucH0jDkjo5OAw==}
     engines: {node: '>=18'}
+    deprecated: Package got merged into @sd-jwt/core, please use this instead
 
   '@sd-jwt/utils@0.7.2':
     resolution: {integrity: sha512-aMPY7uHRMgyI5PlDvEiIc+eBFGC1EM8OCQRiEjJ8HGN0pajWMYj0qwSw7pS90A49/DsYU1a5Zpvb7nyjgGH0Yg==}
     engines: {node: '>=18'}
+    deprecated: Package got merged into @sd-jwt/core, please use this instead
 
   '@sd-jwt/utils@0.9.2':
     resolution: {integrity: sha512-GpTD0isav2f+JyMyzeyf6wV3nYcD5e3oL+sVVr/61Y3oaIBGMWLtGGGhBRMCimSnd8kbb0P9jLxvp7ioASk6vw==}
     engines: {node: '>=18'}
+    deprecated: Package got merged into @sd-jwt/core, please use this instead
 
   '@sinclair/typebox@0.27.10':
     resolution: {integrity: sha512-MTBk/3jGLNB2tVxv6uLlFh1iu64iYOQ2PbdOSK3NW8JZsmlaOh2q6sdtKowBhfw8QFLmYNzTW4/oK4uATIi6ZA==}
@@ -886,8 +989,8 @@ packages:
   '@stablelib/binary@2.0.1':
     resolution: {integrity: sha512-U9iAO8lXgEDONsA0zPPSgcf3HUBNAqHiJmSHgZz62OvC3Hi2Bhc5kTnQ3S1/L+sthDTHtCMhcEiklmIly6uQ3w==}
 
-  '@stablelib/ed25519@2.1.0':
-    resolution: {integrity: sha512-8GLWoJur9nJiErABKHs5MjceSiYJJ2n8QP9k8Q5x6GWU2y5oAQ6qzPh8kCgQy5aHlUxcmRA1frQ5Gu2bHoIDPw==}
+  '@stablelib/ed25519@2.1.1':
+    resolution: {integrity: sha512-A4VE8ylbvQANsl0M2HaS5LD7il0orXuqRzkky3lijJ+efcU9b+GrllOzQt/sxsJZz7IbeRzh4DSzEs9FtNSX2g==}
 
   '@stablelib/hash@2.0.0':
     resolution: {integrity: sha512-u3WPSqGido8lwJuMcrBgM5K54LrPGhkWAdtsyccf7dGsLixAZUds77zOAbu7bvKPwQlmoByH0txBi5rTmEKuHg==}
@@ -898,8 +1001,8 @@ packages:
   '@stablelib/random@2.0.1':
     resolution: {integrity: sha512-W6GAtXEEs7r+dSbuBsvoFmlyL3gLxle41tQkjKu17dDWtDdjhVUbtRfRCQcCUeczwkgjQxMPopgwYEvxXtHXGw==}
 
-  '@stablelib/sha512@2.0.1':
-    resolution: {integrity: sha512-DUNe5cbnoH3sSIN+MG04RvTCLXtkbyy/SnQxiNO+GgF/KSXkkUSlF6mUVvCUdZBZ2X3NgogR+tAvaRSn8wxnLw==}
+  '@stablelib/sha512@2.0.2':
+    resolution: {integrity: sha512-GXsvhU3Q0EA+aXEy1f/misPZVOrgJQeKBaI9x7sp9ipjyv1zZpRrjh1hmHnfzsqFKI01SF3Ojh6JBdxbQYHc+A==}
 
   '@stablelib/wipe@2.0.1':
     resolution: {integrity: sha512-1eU2K9EgOcV4qc9jcP6G72xxZxEm5PfeI5H55l08W95b4oRJaqhmlWRc4xZAm6IVSKhVNxMi66V67hCzzuMTAg==}
@@ -2019,8 +2122,8 @@ packages:
     resolution: {integrity: sha512-0hJU9SCPvmMzIBdZFqNPXWa6dqh7WdH0cII9y+CyS8rG3nL48Bclra9HmKhVVUHyPWNH5Y7xDwAB7bfgSjkUMQ==}
     engines: {node: '>= 0.4'}
 
-  hpke@1.1.8:
-    resolution: {integrity: sha512-SYkH+rlJWclHv/GIrs2PB24B3rEaQr8rIRIpcCd1RIki3ZFck+c3tUukm6gR9k2MQ/LUJ8Gt5JQhaGfkBGaJsg==}
+  hpke@1.1.10:
+    resolution: {integrity: sha512-7jncBw+ZrgPtUt9CTe70sghBMggZQ1EwcIY32pwBuvRG7FMmBwmFzRUEfDEAOHnCVMafLKnW0D383USoTo5ukA==}
 
   html-escaper@2.0.2:
     resolution: {integrity: sha512-H2iMtd0I4Mt5eYiapRdIDjp+XzelXQ0tFE4JS7YFwFevXXMmOp9myNrUvCg0D6ws8iqkRPBfKHgbwig1SmlLfg==}
@@ -2389,8 +2492,8 @@ packages:
     resolution: {integrity: sha512-eTIzlVOSUR+JxdDFepEYcBMtZ9Qqdef+rnzWdRZuMbOywu5tO2w2N7rqjoANZ5k9vywhL6Br1VRjUIgTQx4E8w==}
     engines: {node: '>=6'}
 
-  koffi@2.16.1:
-    resolution: {integrity: sha512-0Ie6CfD026dNfWSosDw9dPxPzO9Rlyo0N8m5r05S8YjytIpuilzMFDMY4IDy/8xQsTwpuVinhncD+S8n3bcYZQ==}
+  koffi@3.4.0:
+    resolution: {integrity: sha512-JwFEg0UpPTphr2maaMcpOMAHGg84M5TFhfzMOY5t1JDwwU+erwSm6eLFhhxVELI3yr1F0g3j2BP7zi0L+1rp3Q==}
 
   ky@1.14.3:
     resolution: {integrity: sha512-9zy9lkjac+TR1c2tG+mkNSVlyOpInnWdSMiue4F+kq8TwJSgv6o8jhLRg8Ho6SnZ9wOYUq/yozts9qQCfk7bIw==}
@@ -3234,8 +3337,8 @@ packages:
     peerDependencies:
       express: '>=4.0.0 || >=5.0.0-beta'
 
-  tar@7.5.13:
-    resolution: {integrity: sha512-tOG/7GyXpFevhXVh8jOPJrmtRpOTsYqUIkVdVooZYJS/z8WhfQUX8RJILmeuJNinGAMSu1veBr4asSHFt5/hng==}
+  tar@7.5.24:
+    resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
   teeny-request@8.0.3:
@@ -3803,22 +3906,22 @@ snapshots:
   '@cbor-extract/cbor-extract-win32-x64@2.2.3':
     optional: true
 
-  '@credo-ts/askar@0.8.0-alpha-20261120171901(@openwallet-foundation/askar-shared@0.6.1)(typescript@5.9.3)':
+  '@credo-ts/askar@0.8.0-alpha-20261202140646(@openwallet-foundation/askar-shared@0.8.0-alpha-20261124202117)(typescript@5.9.3)':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261120171901(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@noble/curves': 2.4.0
-      '@openwallet-foundation/askar-shared': 0.6.1
-      '@panva/hpke-noble': 1.1.8(hpke@1.1.8)
+      '@openwallet-foundation/askar-shared': 0.8.0-alpha-20261124202117
+      '@panva/hpke-noble': 1.1.9(hpke@1.1.10)
       class-transformer: 0.5.1
       class-validator: 0.14.4
-      hpke: 1.1.8
+      hpke: 1.1.10
       rxjs: 7.8.2
       tsyringe: 4.8.0
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  '@credo-ts/core@0.8.0-alpha-20261120171901(typescript@5.9.3)':
+  '@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3)':
     dependencies:
       '@animo-id/pex': 6.1.1
       '@astronautlabs/jsonpath': 1.1.2
@@ -3838,7 +3941,7 @@ snapshots:
       '@sd-jwt/sd-jwt-vc': 0.24.3
       '@sphereon/pex-models': 2.3.2
       '@sphereon/ssi-types': 0.40.1(typescript@5.9.3)
-      '@stablelib/ed25519': 2.1.0
+      '@stablelib/ed25519': 2.1.1
       '@types/events': 3.0.3
       '@types/ws': 8.18.1
       '@verifiables/request-converter': 0.2.0(dcql@4.0.1(typescript@5.9.3))
@@ -3863,35 +3966,35 @@ snapshots:
       - supports-color
       - typescript
 
-  '@credo-ts/didcomm-push-notifications@0.0.1(@credo-ts/core@0.8.0-alpha-20261120171901(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261120171901(typescript@5.9.3))':
+  '@credo-ts/didcomm-push-notifications@0.0.1(@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3))':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261120171901(typescript@5.9.3)
-      '@credo-ts/didcomm': 0.8.0-alpha-20261120171901(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       class-transformer: 0.5.1
       class-validator: 0.14.4
 
-  '@credo-ts/didcomm-shorten-url@0.2.0(@credo-ts/core@0.8.0-alpha-20261120171901(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261120171901(typescript@5.9.3))':
+  '@credo-ts/didcomm-shorten-url@0.2.0(@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3))':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261120171901(typescript@5.9.3)
-      '@credo-ts/didcomm': 0.8.0-alpha-20261120171901(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       class-transformer: 0.5.1
       class-validator: 0.14.4
       reflect-metadata: 0.1.14
       tsyringe: 4.8.0
 
-  '@credo-ts/didcomm-transport-queue-postgres@0.0.3(@credo-ts/core@0.8.0-alpha-20261120171901(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261120171901(typescript@5.9.3))':
+  '@credo-ts/didcomm-transport-queue-postgres@0.0.3(@credo-ts/core@0.8.0-alpha-20261202140646(typescript@5.9.3))(@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3))':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261120171901(typescript@5.9.3)
-      '@credo-ts/didcomm': 0.8.0-alpha-20261120171901(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       pg: 8.20.0
       pg-pubsub: 0.8.1
     transitivePeerDependencies:
       - pg-native
 
-  '@credo-ts/didcomm@0.8.0-alpha-20261120171901(typescript@5.9.3)':
+  '@credo-ts/didcomm@0.8.0-alpha-20261202140646(typescript@5.9.3)':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261120171901(typescript@5.9.3)
-      '@stablelib/ed25519': 2.1.0
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
+      '@stablelib/ed25519': 2.1.1
       class-transformer: 0.5.1
       class-validator: 0.14.4
       luxon: 3.7.2
@@ -3902,15 +4005,15 @@ snapshots:
       - supports-color
       - typescript
 
-  '@credo-ts/node@0.8.0-alpha-20261120171901(typescript@5.9.3)':
+  '@credo-ts/node@0.8.0-alpha-20261202140646(typescript@5.9.3)':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261120171901(typescript@5.9.3)
-      '@credo-ts/didcomm': 0.8.0-alpha-20261120171901(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
+      '@credo-ts/didcomm': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       '@types/express': 5.0.6
       '@types/node': 20.19.39
       '@types/ws': 8.18.1
       express: 5.3.0
-      hpke: 1.1.8
+      hpke: 1.1.10
       rxjs: 7.8.2
       ws: 8.20.0
     transitivePeerDependencies:
@@ -3919,9 +4022,9 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@credo-ts/webvh@0.8.0-alpha-20261120171901(typescript@5.9.3)':
+  '@credo-ts/webvh@0.8.0-alpha-20261202140646(typescript@5.9.3)':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261120171901(typescript@5.9.3)
+      '@credo-ts/core': 0.8.0-alpha-20261202140646(typescript@5.9.3)
       class-transformer: 0.5.1
       class-validator: 0.14.4
       didwebvh-ts: 2.8.0
@@ -4302,6 +4405,66 @@ snapshots:
       lodash: 4.18.1
     optional: true
 
+  '@koromix/koffi-android-arm64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-android-x64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-darwin-arm64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-darwin-x64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-freebsd-arm64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-freebsd-ia32@3.4.0':
+    optional: true
+
+  '@koromix/koffi-freebsd-x64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-linux-arm64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-linux-arm@3.4.0':
+    optional: true
+
+  '@koromix/koffi-linux-ia32@3.4.0':
+    optional: true
+
+  '@koromix/koffi-linux-loong64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-linux-ppc64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-linux-riscv64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-linux-x64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-openbsd-arm64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-openbsd-ia32@3.4.0':
+    optional: true
+
+  '@koromix/koffi-openbsd-x64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-win32-arm64@3.4.0':
+    optional: true
+
+  '@koromix/koffi-win32-ia32@3.4.0':
+    optional: true
+
+  '@koromix/koffi-win32-x64@3.4.0':
+    optional: true
+
   '@noble/ciphers@2.4.0': {}
 
   '@noble/curves@2.4.0':
@@ -4332,15 +4495,15 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.1
 
-  '@openwallet-foundation/askar-nodejs@0.6.1':
+  '@openwallet-foundation/askar-nodejs@0.8.0-alpha-20261124202117':
     dependencies:
-      '@openwallet-foundation/askar-shared': 0.6.1
-      koffi: 2.16.1
+      '@openwallet-foundation/askar-shared': 0.8.0-alpha-20261124202117
+      koffi: 3.4.0
 
-  '@openwallet-foundation/askar-shared@0.6.1':
+  '@openwallet-foundation/askar-shared@0.8.0-alpha-20261124202117':
     dependencies:
       buffer: 6.0.3
-      tar: 7.5.13
+      tar: 7.5.24
 
   '@owf/cose@0.7.0':
     dependencies:
@@ -4376,13 +4539,13 @@ snapshots:
       '@peculiar/asn1-x509-qualified-etsi': 2.11.1
       asn1js: 4.0.0
 
-  '@panva/hpke-noble@1.1.8(hpke@1.1.8)':
+  '@panva/hpke-noble@1.1.9(hpke@1.1.10)':
     dependencies:
       '@noble/ciphers': 2.4.0
       '@noble/curves': 2.4.0
       '@noble/hashes': 2.4.0
       '@noble/post-quantum': 0.7.1
-      hpke: 1.1.8
+      hpke: 1.1.10
 
   '@paralleldrive/cuid2@2.3.1':
     dependencies:
@@ -4656,10 +4819,10 @@ snapshots:
     dependencies:
       '@stablelib/int': 2.0.1
 
-  '@stablelib/ed25519@2.1.0':
+  '@stablelib/ed25519@2.1.1':
     dependencies:
       '@stablelib/random': 2.0.1
-      '@stablelib/sha512': 2.0.1
+      '@stablelib/sha512': 2.0.2
       '@stablelib/wipe': 2.0.1
 
   '@stablelib/hash@2.0.0': {}
@@ -4671,7 +4834,7 @@ snapshots:
       '@stablelib/binary': 2.0.1
       '@stablelib/wipe': 2.0.1
 
-  '@stablelib/sha512@2.0.1':
+  '@stablelib/sha512@2.0.2':
     dependencies:
       '@stablelib/binary': 2.0.1
       '@stablelib/hash': 2.0.0
@@ -6060,7 +6223,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hpke@1.1.8: {}
+  hpke@1.1.10: {}
 
   html-escaper@2.0.2: {}
 
@@ -6642,7 +6805,28 @@ snapshots:
 
   kleur@3.0.3: {}
 
-  koffi@2.16.1: {}
+  koffi@3.4.0:
+    optionalDependencies:
+      '@koromix/koffi-android-arm64': 3.4.0
+      '@koromix/koffi-android-x64': 3.4.0
+      '@koromix/koffi-darwin-arm64': 3.4.0
+      '@koromix/koffi-darwin-x64': 3.4.0
+      '@koromix/koffi-freebsd-arm64': 3.4.0
+      '@koromix/koffi-freebsd-ia32': 3.4.0
+      '@koromix/koffi-freebsd-x64': 3.4.0
+      '@koromix/koffi-linux-arm': 3.4.0
+      '@koromix/koffi-linux-arm64': 3.4.0
+      '@koromix/koffi-linux-ia32': 3.4.0
+      '@koromix/koffi-linux-loong64': 3.4.0
+      '@koromix/koffi-linux-ppc64': 3.4.0
+      '@koromix/koffi-linux-riscv64': 3.4.0
+      '@koromix/koffi-linux-x64': 3.4.0
+      '@koromix/koffi-openbsd-arm64': 3.4.0
+      '@koromix/koffi-openbsd-ia32': 3.4.0
+      '@koromix/koffi-openbsd-x64': 3.4.0
+      '@koromix/koffi-win32-arm64': 3.4.0
+      '@koromix/koffi-win32-ia32': 3.4.0
+      '@koromix/koffi-win32-x64': 3.4.0
 
   ky@1.14.3: {}
 
@@ -7482,7 +7666,7 @@ snapshots:
       express: 4.22.1
       swagger-ui-dist: 5.32.2
 
-  tar@7.5.13:
+  tar@7.5.24:
     dependencies:
       '@isaacs/fs-minipass': 4.0.1
       chownr: 3.0.0

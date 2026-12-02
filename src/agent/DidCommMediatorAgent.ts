@@ -20,7 +20,6 @@ import {
   WebDidResolver,
 } from '@credo-ts/core'
 import { askarNodeJS, KdfMethod } from '@openwallet-foundation/askar-nodejs'
-import { createRequire } from 'module'
 import {
   DidCommHttpOutboundTransport,
   DidCommMessageForwardingStrategy,
@@ -492,13 +491,9 @@ type AskarPostgresStorageConfig = {
   credentials: { account: string; password: string; adminAccount?: string; adminPassword?: string }
 }
 
-const cjsRequire = createRequire(import.meta.url)
-const askarShared = cjsRequire('@openwallet-foundation/askar-shared')
-askarShared.registerAskar?.({ askar: askarNodeJS })
 const askarModulePromise = import('@credo-ts/askar')
 
 export const createMediator = async (options: CloudAgentOptions): Promise<DidCommMediatorAgent> => {
-  options.config.logger?.debug?.(`Askar backend registered: ${Boolean(askarShared.askar)}`)
   const { AskarModule } = await askarModulePromise
   const askar = askarNodeJS
 
